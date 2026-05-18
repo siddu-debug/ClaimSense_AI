@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.env
+.venv
+__pycache__/
+*.pyc
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Build files
+build/
+dist/
